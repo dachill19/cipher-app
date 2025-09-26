@@ -71,15 +71,7 @@ Untuk memudahkan testing, kami telah menyediakan beberapa file:
     - **Clear:** Untuk menghapus input
 5. **Download Hasil** setelah pemrosesan selesai
 
-## Contoh Penggunaan
-
-### Text Encryption
-
--   Input: `abcxyz`
--   Encrypted: `FGHCDE`
--   Decrypted: `ABCXYZ`
-
-### File Encryption
+## Enkripsi File
 
 -   Semua jenis file dapat dienkripsi (gambar, video, audio, dokumen, dll.)
 -   File hasil enkripsi akan berformat `.dat`
